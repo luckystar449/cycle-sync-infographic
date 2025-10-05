@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train Smarter: A Cycle-Syncing Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-[#073B4C]">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-[#118AB2] mb-2">Train Smarter, Not Harder</h1>
+            <p class="text-lg md:text-xl text-[#073B4C]">Your Guide to Cycle-Syncing for Peak Performance & Back Health</p>
+        </header>
+
+        <section class="mb-16">
+            <p class="text-center max-w-3xl mx-auto text-base md:text-lg mb-8">
+                Cycle-syncing aligns your workouts with the natural hormonal fluctuations of your menstrual cycle. By understanding when your body is primed for high intensity versus when it needs rest, you can optimize your training, boost energy, and maintain back health—all by working with your body, not against it. This guide is tailored for a 35-day cycle using low-impact, back-friendly exercises.
+            </p>
+            <div class="bg-white rounded-lg shadow-md p-6">
+                 <h2 class="text-2xl font-bold text-center mb-4 text-[#118AB2]">Hormonal Journey Through a 35-Day Cycle</h2>
+                 <p class="text-center text-sm text-gray-600 mb-4">This chart illustrates the typical rise and fall of estrogen and progesterone. Estrogen fuels your energy and strength in the first half (Follicular Phase), while progesterone dominates the second half (Luteal Phase), signaling a time for endurance and recovery.</p>
+                <div class="chart-container h-64 md:h-96">
+                    <canvas id="hormoneLevelsChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-8 text-[#118AB2]">The Four Phases of Your Cycle</h2>
+             <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4 text-center">
+                <div class="p-4 rounded-lg bg-white shadow-md w-full md:w-1/4">
+                    <h3 class="font-bold text-[#FF6B6B]">Phase 1: Menstrual</h3>
+                    <p class="text-sm">Days 1-5</p>
+                </div>
+                <div class="text-2xl text-[#118AB2] font-mono">&rarr;</div>
+                <div class="p-4 rounded-lg bg-white shadow-md w-full md:w-1/4">
+                    <h3 class="font-bold text-[#FFD166]">Phase 2: Follicular</h3>
+                    <p class="text-sm">Days 6-20</p>
+                </div>
+                <div class="text-2xl text-[#118AB2] font-mono">&rarr;</div>
+                 <div class="p-4 rounded-lg bg-white shadow-md w-full md:w-1/4">
+                    <h3 class="font-bold text-[#06D6A0]">Phase 3: Ovulatory</h3>
+                    <p class="text-sm">~Day 21</p>
+                </div>
+                 <div class="text-2xl text-[#118AB2] font-mono">&rarr;</div>
+                 <div class="p-4 rounded-lg bg-white shadow-md w-full md:w-1/4">
+                    <h3 class="font-bold text-[#118AB2]">Phase 4: Luteal</h3>
+                    <p class="text-sm">Days 22-35</p>
+                </div>
+            </div>
+        </section>
+
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-2xl font-bold mb-4 text-[#FF6B6B]">Phase 1: The Reset (Menstrual)</h3>
+                <p class="mb-4">With hormones at their lowest, your body needs rest. Energy is low, making this the perfect time for gentle, restorative movement that supports your back and eases cramps.</p>
+                <div class="text-center p-4 bg-red-50 rounded-lg">
+                    <p class="text-5xl mb-2">🧘‍♀️</p>
+                    <p class="font-bold text-lg text-[#FF6B6B]">Focus: Recovery & Gentle Movement</p>
+                    <p class="text-sm">Activities: Yin Yoga, Slow Swimming, Gentle Pilates & Stretching.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-2xl font-bold mb-4 text-[#FFD166]">Phase 2: The Build (Follicular)</h3>
+                <p class="mb-4">As estrogen rises, so do your energy, strength, and mood. This extended phase is your prime time to push intensity, build muscle, and master new skills. Your body is ready to go hard.</p>
+                 <div class="text-center p-4 bg-yellow-50 rounded-lg">
+                    <p class="text-5xl mb-2">🤸‍♀️</p>
+                    <p class="font-bold text-lg text-[#FFD166]">Focus: Intensity, Speed & Strength</p>
+                    <p class="text-sm">Activities: Low-Impact HIIT, Power Yoga, Challenging Barre, and High-Intensity Swimming.</p>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-md p-6 md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-center mb-4 text-[#118AB2]">Workout Intensity & Focus by Phase</h3>
+                    <p class="mb-4 text-sm text-gray-600">Your cycle dictates your ideal workout intensity. The follicular and ovulatory phases are perfect for high-energy sessions. In contrast, the menstrual and luteal phases are better suited for moderate and restorative activities, allowing your body to adapt and recover effectively.</p>
+                    <div class="chart-container h-64 sm:h-72">
+                        <canvas id="workoutIntensityChart"></canvas>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold text-center mb-2 text-[#118AB2]">Suggested Workout Mix</h3>
+                     <p class="mb-4 text-sm text-center text-gray-600">Here's how you might distribute your efforts during the two main training periods of your cycle.</p>
+                    <div class="flex flex-col space-y-4">
+                        <div>
+                            <h4 class="font-bold text-center text-[#FFD166]">Follicular Phase Focus</h4>
+                            <div class="chart-container h-48 sm:h-56">
+                                <canvas id="follicularFocusChart"></canvas>
+                            </div>
+                        </div>
+                        <div>
+                           <h4 class="font-bold text-center text-[#118AB2]">Luteal Phase Focus</h4>
+                            <div class="chart-container h-48 sm:h-56">
+                                <canvas id="lutealFocusChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-2xl font-bold mb-4 text-[#06D6A0]">Phase 3: The Peak (Ovulatory)</h3>
+                <p class="mb-4">A surge in hormones gives you a short but powerful window of peak strength and energy. This is the day to challenge yourself and aim for a personal best in your chosen activity.</p>
+                 <div class="text-center p-4 bg-green-50 rounded-lg">
+                    <p class="text-5xl mb-2">🏆</p>
+                    <p class="font-bold text-lg text-[#06D6A0]">Focus: Maximal Performance</p>
+                    <p class="text-sm">Activities: Max Speed/Distance Swim, Your Most Challenging HIIT or Barre Session.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-2xl font-bold mb-4 text-[#118AB2]">Phase 4: The Slow Down (Luteal)</h3>
+                <p class="mb-4">Progesterone rises, increasing body temperature and slowing recovery. Shift your focus from intensity to endurance and maintenance. Listen to your body as PMS symptoms may appear late in this phase.</p>
+                 <div class="text-center p-4 bg-blue-50 rounded-lg">
+                    <p class="text-5xl mb-2">🏊‍♀️</p>
+                    <p class="font-bold text-lg text-[#118AB2]">Focus: Endurance & Maintenance</p>
+                    <p class="text-sm">Activities: Steady-State Swimming, Mat Pilates, Moderate Barre, and Hatha Yoga.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <section class="mt-16">
+            <h2 class="text-3xl font-bold text-center mb-8 text-[#118AB2]">Your 5-Week Training Block</h2>
+            <div class="bg-white rounded-lg shadow-md p-6">
+                 <p class="text-center max-w-3xl mx-auto text-base md:text-lg mb-8">
+                Here’s how to structure your training over a 5-week period to align with your 35-day cycle. Each week has a specific goal, building up to a peak and then tapering down to allow for recovery and adaptation.
+                </p>
+                <div class="flex flex-col md:flex-row justify-between space-y-6 md:space-y-0 md:space-x-4">
+                    <div class="flex-1 text-center p-4 bg-gray-50 rounded-lg">
+                        <p class="font-bold text-lg">Week 1</p>
+                        <p class="text-sm text-[#FF6B6B] font-semibold">(Days 1-7)</p>
+                        <p class="mt-2 text-3xl">🧘‍♀️</p>
+                        <p class="font-semibold mt-2">Recovery & Base</p>
+                        <p class="text-xs mt-1">Gentle yoga, walking, and light swimming.</p>
+                    </div>
+                    <div class="flex-1 text-center p-4 bg-gray-50 rounded-lg">
+                        <p class="font-bold text-lg">Week 2</p>
+                        <p class="text-sm text-[#FFD166] font-semibold">(Days 8-14)</p>
+                        <p class="mt-2 text-3xl">🤸‍♀️</p>
+                        <p class="font-semibold mt-2">Build 1: Speed</p>
+                        <p class="text-xs mt-1">Intense swimming, HIIT, and challenging Barre.</p>
+                    </div>
+                     <div class="flex-1 text-center p-4 bg-gray-50 rounded-lg">
+                        <p class="font-bold text-lg">Week 3</p>
+                        <p class="text-sm text-[#06D6A0] font-semibold">(Days 15-21)</p>
+                         <p class="mt-2 text-3xl">🏆</p>
+                        <p class="font-semibold mt-2">Build 2: Max Peak</p>
+                        <p class="text-xs mt-1">Aim for personal bests around Day 21.</p>
+                    </div>
+                     <div class="flex-1 text-center p-4 bg-gray-50 rounded-lg">
+                        <p class="font-bold text-lg">Week 4</p>
+                        <p class="text-sm text-[#118AB2] font-semibold">(Days 22-28)</p>
+                         <p class="mt-2 text-3xl">🏊‍♀️</p>
+                        <p class="font-semibold mt-2">Maintenance</p>
+                        <p class="text-xs mt-1">Steady-state cardio and mat Pilates.</p>
+                    </div>
+                    <div class="flex-1 text-center p-4 bg-gray-50 rounded-lg">
+                        <p class="font-bold text-lg">Week 5</p>
+                        <p class="text-sm text-[#073B4C] font-semibold">(Days 29-35)</p>
+                        <p class="mt-2 text-3xl">🚶‍♀️</p>
+                        <p class="font-semibold mt-2">De-load & Mobility</p>
+                        <p class="text-xs mt-1">Reduce intensity, focus on mobility and walking.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        const FONT_COLOR = '#073B4C';
+        const GRID_COLOR = '#D1D5DB';
+        const PALETTE = {
+            coral: '#FF6B6B',
+            yellow: '#FFD166',
+            green: '#06D6A0',
+            blue: '#118AB2',
+            darkBlue: '#073B4C'
+        };
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+        
+        const commonOptions = {
+            maintainAspectRatio: false,
+            responsive: true,
+            plugins: {
+                legend: {
+                    labels: {
+                        color: FONT_COLOR,
+                        font: { size: 12 }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    ticks: { color: FONT_COLOR, font: { size: 12 } },
+                    grid: { color: GRID_COLOR }
+                },
+                x: {
+                    ticks: { color: FONT_COLOR, font: { size: 12 } },
+                    grid: { color: 'transparent' }
+                }
+            }
+        };
+
+        const hormoneData = {
+            labels: Array.from({ length: 35 }, (_, i) => `Day ${i + 1}`),
+            datasets: [
+                {
+                    label: 'Estrogen',
+                    data: [2, 2, 3, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 18, 16, 14, 15, 16, 15, 14, 12, 10, 8, 6, 4, 3, 2],
+                    borderColor: PALETTE.yellow,
+                    backgroundColor: PALETTE.yellow + '33',
+                    fill: true,
+                    tension: 0.4,
+                },
+                {
+                    label: 'Progesterone',
+                    data: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16, 18, 17, 16, 14, 12, 9, 6, 4, 2, 1],
+                    borderColor: PALETTE.blue,
+                    backgroundColor: PALETTE.blue + '33',
+                    fill: true,
+                    tension: 0.4,
+                }
+            ]
+        };
+        new Chart(document.getElementById('hormoneLevelsChart'), {
+            type: 'line',
+            data: hormoneData,
+            options: {
+                ...commonOptions,
+                elements: { point: { radius: 0 } },
+                scales: {
+                    y: { ...commonOptions.scales.y, suggestedMin: 0, title: { display: true, text: 'Relative Hormone Level', color: FONT_COLOR } },
+                    x: { ...commonOptions.scales.x, ticks: { maxTicksLimit: 10, color: FONT_COLOR } }
+                }
+            }
+        });
+
+        const workoutIntensityData = {
+            labels: ['Menstrual', 'Follicular', 'Ovulatory', 'Luteal'],
+            datasets: [{
+                label: 'Perceived Intensity (1-10)',
+                data: [2, 8, 10, 5],
+                backgroundColor: [PALETTE.coral, PALETTE.yellow, PALETTE.green, PALETTE.blue],
+                borderColor: [PALETTE.coral, PALETTE.yellow, PALETTE.green, PALETTE.blue],
+                borderWidth: 1
+            }]
+        };
+        new Chart(document.getElementById('workoutIntensityChart'), {
+            type: 'bar',
+            data: workoutIntensityData,
+            options: { ...commonOptions, plugins: { ...commonOptions.plugins, legend: { display: false } }, scales: { y: { ...commonOptions.scales.y, suggestedMax: 10, title: { display: true, text: 'Intensity Level', color: FONT_COLOR } }, x: commonOptions.scales.x } }
+        });
+        
+        const donutOptions = {
+             maintainAspectRatio: false,
+             responsive: true,
+             plugins: {
+                legend: { position: 'bottom', labels: { color: FONT_COLOR, boxWidth: 20, padding: 15 } },
+                tooltip: { callbacks: { title: tooltipTitleCallback } }
+             }
+        };
+
+        const follicularFocusData = {
+            labels: ['HIIT/Barre', 'Power Yoga/Pilates', 'Intense Swimming'],
+            datasets: [{
+                label: 'Workout Focus',
+                data: [40, 30, 30],
+                backgroundColor: [PALETTE.yellow, PALETTE.green, PALETTE.darkBlue],
+                hoverOffset: 4
+            }]
+        };
+        new Chart(document.getElementById('follicularFocusChart'), { type: 'doughnut', data: follicularFocusData, options: donutOptions });
+
+        const lutealFocusData = {
+            labels: ['Steady Swim/Walk', 'Mat Pilates', 'Flow Yoga'],
+            datasets: [{
+                label: 'Workout Focus',
+                data: [50, 30, 20],
+                backgroundColor: [PALETTE.blue, PALETTE.coral, PALETTE.darkBlue],
+                hoverOffset: 4
+            }]
+        };
+        new Chart(document.getElementById('lutealFocusChart'), { type: 'doughnut', data: lutealFocusData, options: donutOptions });
+
+    </script>
+</body>
+</html>
